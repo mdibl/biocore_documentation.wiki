@@ -1,0 +1,11 @@
+- Raw experimental data (and associated info, such as a design file)
+- External reference materials (ensembl, orthodb, wormbase, ncbi, etc), **as downloaded (tar, gz, etc)**
+- Decompressed reference materials (when they can't be used in the downloaded form)
+- Processed (transformed) versions of reference materials (such as indexing for alignment, extraction of data with bedtools, etc)
+- Analysis (involving raw data, tools, reference data, and associated configuration files)
+- Software packages downloaded from external sources
+- Software developed in house
+- Workflow scripts
+- Configuration files (for use with scripts)
+- Log files detailing output of various processes
+- Documentation (arguably should be included with any of the classes above)
