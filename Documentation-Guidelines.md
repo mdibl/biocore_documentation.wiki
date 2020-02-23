@@ -8,3 +8,5 @@ First off, Code.  This section is the meat-and-potatoes of our repo(s), and hold
 We have not yet decided on the specific License to adhere to, probably GPL2, but one should exist nontheless.
 * #### Readme.txt:
 While repository specific details should exist in the Wiki, there should also be a ReadMe file that contains instructions on how to use the code, any dependencies that may be required, and a short blurb as to what it is / use cases.
+* #### Docker File:
+This won't be required for everything, but any program or cwl script we write / work with *should* have a Docker File associated with it.  This will greatly increase it's portability, help users avoid dependency hell, and improve stability. 
