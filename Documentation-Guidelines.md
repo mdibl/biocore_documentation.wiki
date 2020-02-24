@@ -20,4 +20,7 @@ When opening an Issue, the initial comment should be adequately detailed, with i
 Participants who are working on the Issue.  You have the capability to add yourself, or others (if you are the author iirc).  As an Assignee, it is expected that you will thoroughly document progress made, questions had, and other such things through the comment stream.  This allows for quick collaboration, reproducibility, and saves time.
 *#### Labels
 Labels allow for further classification of the Issue raised.  They range from *bug*, to *question*, to marking for *help wanted*.  Very useful, and should be included with every Issue to further clarify and keep tasks organized.
+*#### Projects
+The project that the Issue has been raised under.  Every Issue should have a specific project associated with it.
+
  
