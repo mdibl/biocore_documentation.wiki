@@ -16,11 +16,11 @@ When applicable, there should be a separate directory that holds test files.  Th
 Next up is the Issues tab.  This is a section that has been previously unused, but will be leveraged to track changes within our repositories and the Biocore structure as a whole.  For example, if there is a directory that breaks our established naming conventions, an Issue will be opened to reflect that fact.  This ensures that 1) the problem will be persistently visible until resolved, and 2) that steps taken to fix will be documented.  The latter will of course depend upon the diligence of the maintainers, but it is a critical component that cannot be ignored.
 * ### Contents of an Issue
 When opening an Issue, the initial comment should be adequately detailed, with information on how to replicate the problem, if necessary.  Below are ways to interact with an Issue, and can be found to the right of the comment stream.
-*#### Assignees
+* #### Assignees
 Participants who are working on the Issue.  You have the capability to add yourself, or others (if you are the author iirc).  As an Assignee, it is expected that you will thoroughly document progress made, questions had, and other such things through the comment stream.  This allows for quick collaboration, reproducibility, and saves time.
-*#### Labels
+* #### Labels
 Labels allow for further classification of the Issue raised.  They range from *bug*, to *question*, to marking for *help wanted*.  Very useful, and should be included with every Issue to further clarify and keep tasks organized.
-*#### Projects
+* #### Projects
 The project that the Issue has been raised under.  Every Issue should have a specific project associated with it.
 
  
