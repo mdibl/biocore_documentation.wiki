@@ -14,7 +14,7 @@ This won't be required for everything, but any program or cwl script we write / 
 When applicable, there should be a separate directory that holds test files.  This will allow for quick trial runs of the code, as well as provide a good bed for test-cases to be developed.  We (and users) should not have to hunt down example data to run through our program, it should already exist in our repo (albeit in a very cut-down format).
 ## Issues
 Next up is the Issues tab.  This is a section that has been previously unused, but will be leveraged to track changes within our repositories and the Biocore structure as a whole.  For example, if there is a directory that breaks our established naming conventions, an Issue will be opened to reflect that fact.  This ensures that 1) the problem will be persistently visible until resolved, and 2) that steps taken to fix will be documented.  The latter will of course depend upon the diligence of the maintainers, but it is a critical component that cannot be ignored.
-* ### Contents of an Issue
+* ### Contents
 When opening an Issue, the initial comment should be adequately detailed, with information on how to replicate the problem, if necessary.  Below are ways to interact with an Issue, and can be found to the right of the comment stream.
 * #### Assignees
 Participants who are working on the Issue.  You have the capability to add yourself, or others (if you are the author iirc).  As an Assignee, it is expected that you will thoroughly document progress made, questions had, and other such things through the comment stream.  This allows for quick collaboration, reproducibility, and saves time.
