@@ -21,6 +21,12 @@ Participants who are working on the Issue.  You have the capability to add yours
 * #### Labels
 Labels allow for further classification of the Issue raised.  They range from *bug*, to *question*, to marking for *help wanted*.  Very useful, and should be included with every Issue to further clarify and keep tasks organized.
 * #### Projects
-The project that the Issue has been raised under.  Every Issue should have a specific project associated with it.
+The project that the Issue has been raised under.  Every Issue should have a specific project associated with it.  If one does not exist, it should be created.
+## Pull Requests
+Used to review changes being made to the repository. Our team is not large enough to warrant these yet.  As it grows, and collaborators contribute, I assume this function will become more prominent.
+## Actions
+Another component that has not seen any immediate use.  Actions allow for workflows to be created, letting you build, test, and deploy your code.  Additionally, you can post code reviews, initiate branch management, and triage Issues.
+
+
 
  
