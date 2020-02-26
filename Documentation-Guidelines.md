@@ -30,4 +30,7 @@ Another component that has not seen any immediate use.  Actions allow for workfl
 Projects are to be our main method of tracking discrete and over-arching tasks in the Biocore.  Where Issues are more singular and bite-sized, projects would be what a number of Issues could or would be grouped under.  For example, an Issue would be relegated to, say, fixing n folders that are breaking convention, whereas a Project would be the general task of reforming a file systems naming convention.
 ### Project Features
 * #### Sorting Tasks
-
+Allows you do add and prioritize Issues and Pull Requests to a project board.  Also support note cards that contain additional tasks and ideas.
+* #### Project Planning
+Sort tasks into columns by their status.  This includes adding status indicators such as "To Do", "In Progress", and "Done".
+ 
