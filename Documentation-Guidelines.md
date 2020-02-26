@@ -27,4 +27,4 @@ Used to review changes being made to the repository. Our team is not large enoug
 ## Actions Tab
 Another component that has not seen any immediate use.  Actions allow for workflows to be created, letting you build, test, and deploy your code.  Additionally, you can post code reviews, initiate branch management, and triage Issues.
 ## Projects Tab
-Projects are to be our main method of tracking discrete and over-arching tasks in the Biocore.  Where Issues are more singular and bite-sized, projects would be what a number of Issues could or would be grouped under.  For example, an Issue would be relegated to something like "fix n folders that are breaking convention", whereas a Project would be the general task of reforming a file systems naming convention.
+Projects are to be our main method of tracking discrete and over-arching tasks in the Biocore.  Where Issues are more singular and bite-sized, projects would be what a number of Issues could or would be grouped under.  For example, an Issue would be relegated to, say, fixing n folders that are breaking convention, whereas a Project would be the general task of reforming a file systems naming convention.
