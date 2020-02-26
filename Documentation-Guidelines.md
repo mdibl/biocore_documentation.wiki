@@ -33,4 +33,12 @@ Projects are to be our main method of tracking discrete and over-arching tasks i
 Allows you do add and prioritize Issues and Pull Requests to a project board.  Also support note cards that contain additional tasks and ideas.
 * #### Project Planning
 Sort tasks into columns by their status.  This includes adding status indicators such as "To Do", "In Progress", and "Done".
+* #### Workflow Automation
+A neat feature that should see more use.  Basically allows you to automate task status updating and project management, mostly through the use of coded Git commit messages.
+* #### Progress Tracking
+Track everything that changes in your project, and keep up to date detailed logs.
+* #### Share Status
+Lets you share every singular card associated with project, allows for easier collaboration within and outside a team.
+* #### Wrap Up
+Once a project is complete and all tasks are done, close the project board, and it's removed from the active project list.  Helps cut down on clutter and contribute to a cleaner repo overall.
  
