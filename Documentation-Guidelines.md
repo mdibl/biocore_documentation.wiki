@@ -41,4 +41,5 @@ Track everything that changes in your project, and keep up to date detailed logs
 Lets you share every singular card associated with project, allows for easier collaboration within and outside a team.
 * #### Wrap Up
 Once a project is complete and all tasks are done, close the project board, and it's removed from the active project list.  Helps cut down on clutter and contribute to a cleaner repo overall.
- 
+## Wiki Tab
+The wiki's main function is to be used as a central location for documentation specific to the repository it is under. For example, documentation related to the IDEA project would be stored within its wiki. However, care should be taken to not confuse general with repository specific docs. While our biocore_analysis repository is primarily used for CWL wrappers and code, documentation related to CWL Best Practices should be placed in the biocore_documentation repository wiki.
