@@ -21,7 +21,7 @@ Lists and describes each biological samples under investigation. Includes protoc
 * #### Protocols
 The overall protocols adhered to in the overall experiment.  Required are:
   * **growth protocol:** conditions that were used to grow or maintain organisms or cells prior to extract preparations
-  * **treatment protocol**
+  * **treatment protocol:** treatments applied to biological material prior to extract preparations
   * **extract protocol**
   * **library construction protocol**
   * **library strategy**
