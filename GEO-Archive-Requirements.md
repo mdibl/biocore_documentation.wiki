@@ -14,19 +14,19 @@ Raw data are the original files containing reads and quality scores, as generate
 ## Metadata Spreadsheet Requirements
 It is recommended that GEOs metadata template be used (and followed) when going through the submission process. The 7 main sections are as follows:
 ### Requires Collaborator Input
-* **Series**
+* #### Series
 Describes the overall experiment, and includes the title, a short summary, design rational, along with the list of contributors/authors.
-* **Samples**
+* #### Samples
 Lists and describes each biological samples under investigation. Includes protocols that may be specific to singular samples. Meant to hold characteristic details such as tissue, genotype, and treatment.
-* **Protocols**
+* #### Protocols
 The overall protocols adhered to in the overall experiment.  Required are:
-  * growth protocol: conditions that were used to grow or maintain organisms or cells prior to extract preparations
-  * treatment protocol
-  * extract protocol
-  * library construction protocol
-  * library strategy
+  * **growth protocol:** conditions that were used to grow or maintain organisms or cells prior to extract preparations
+  * **treatment protocol**
+  * **extract protocol**
+  * **library construction protocol**
+  * **library strategy**
 ### Biocore Handled
-* Data Processing Pipeline
-* Processed Data Files
-* Raw Files
-* Paired-End Experiments
+* #### Data Processing Pipeline
+* #### Processed Data Files
+* #### Raw Files
+* #### Paired-End Experiments
