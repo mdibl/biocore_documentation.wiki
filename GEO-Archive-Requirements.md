@@ -22,9 +22,9 @@ Lists and describes each biological samples under investigation. Includes protoc
 The overall protocols adhered to in the overall experiment.  Required are:
   * **growth protocol:** conditions that were used to grow or maintain organisms or cells prior to extract preparations
   * **treatment protocol:** treatments applied to biological material prior to extract preparations
-  * **extract protocol**
+  * **extract protocol:** protocols used to extract and prepare the materials to be sequenced
   * **library construction protocol**
-  * **library strategy**
+  * **library strategy:** Short Read Archive-specific field that describes the sequencing technique for this library 
 ### Biocore Handled
 * #### Data Processing Pipeline
 * #### Processed Data Files
