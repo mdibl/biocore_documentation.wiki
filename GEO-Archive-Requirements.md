@@ -27,6 +27,8 @@ The overall protocols adhered to in the overall experiment.  Required are:
   * **library strategy:** Short Read Archive-specific field that describes the sequencing technique for this library 
 ### Biocore Handled
 * #### Data Processing Pipeline
+Steps of the pipeline include base-calling, alignment, filtering, peak-calling, and generation of normlaized abundance measurements, etc. Required for each step are the software name, version, and parameters
 * #### Processed Data Files
+
 * #### Raw Files
 * #### Paired-End Experiments
