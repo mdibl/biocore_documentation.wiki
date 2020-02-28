@@ -20,11 +20,11 @@ Describes the overall experiment, and includes the title, a short summary, desig
 Lists and describes each biological samples under investigation. Includes protocols that may be specific to singular samples. Meant to hold characteristic details such as tissue, genotype, and treatment.
 * **Protocols**
 The overall protocols adhered to in the overall experiment.  Required are:
-* growth protocol
-* treatment protocol
-* extract protocol
-* library construction protocol
-* library strategy
+  * growth protocol
+  * treatment protocol
+  * extract protocol
+  * library construction protocol
+  * library strategy
 ### Biocore Handled
 * Data Processing Pipeline
 * Processed Data Files
