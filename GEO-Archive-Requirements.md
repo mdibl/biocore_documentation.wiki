@@ -20,7 +20,7 @@ Describes the overall experiment, and includes the title, a short summary, desig
 Lists and describes each biological samples under investigation. Includes protocols that may be specific to singular samples. Meant to hold characteristic details such as tissue, genotype, and treatment.
 * **Protocols**
 The overall protocols adhered to in the overall experiment.  Required are:
-  * growth protocol
+  * growth protocol: conditions that were used to grow or maintain organisms or cells prior to extract preparations
   * treatment protocol
   * extract protocol
   * library construction protocol
