@@ -5,6 +5,6 @@ The metadata sheet is comprised of descriptive information related to the overal
 
 * #### Processed data files
 Data on which the conclusions in the related manuscript are based. This does not mean standard alignment files, but data for features of interest. These features can be genes, transcripts, exons, miRNA, or another genetic entity. There generally are either:
-** raw counts of sequencing reads
-** normalized abundance measurements, meaning output from edgeR, DESeq, etc
+* ##### raw counts of sequencing reads
+* ##### normalized abundance measurements, meaning output from edgeR, DESeq, etc
 * #### Raw data files
