@@ -13,7 +13,7 @@ Raw data are the original files containing reads and quality scores, as generate
 * Acceptable formats include FASTQ, but there are others detailed in the SRA File Format Guide
 ## Metadata Requirements
 It is recommended that GEOs metadata template be used (and followed) when going through the submission process. The 7 main sections are as follows:
-### Require Collaborator Input
+### Requires Collaborator Input
 * **Series**
 Describes the overall experiment, and includes the title, a short summary, design rational, along with the list of contributors/authors.
 * **Samples**
@@ -25,7 +25,7 @@ The overall protocols adhered to in the overall experiment.  Required are:
 * extract protocol
 * library construction protocol
 * library strategy
-### Biocore Specific
+### Biocore Handled
 * Data Processing Pipeline
 * Processed Data Files
 * Raw Files
