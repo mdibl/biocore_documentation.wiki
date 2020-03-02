@@ -5,7 +5,7 @@ We have not yet decided on the specific License to adhere to, probably GPL3, but
 * #### Readme.txt
 While repository specific details should exist in the Wiki, there should also be a ReadMe file that contains instructions on how to use the code, any dependencies that may be required, and a short blurb as to what it is.
 * #### Docker File
-This won't be required for everything, but any program or cwl script we write / work with *should* have a Docker File associated with it.  This will greatly increase it's portability, help users avoid dependency hell, and improve stability.
+This won't be required for everything, but any program or cwl script we write / work with *should* have a Docker File associated with it.  This will greatly increase it's portability, help users avoid dependency hell, and improve stability and reproducibility.
 * #### Tests Directory + Files
 When applicable, there should be a separate directory that holds test files.  This will allow for quick trial runs of the code, as well as provide a good bed for test-cases to be developed.  We (and users) should not have to hunt down example data to run through our program, it should already exist in our repo (albeit in a very cut-down format).
 ## Issues Tab
