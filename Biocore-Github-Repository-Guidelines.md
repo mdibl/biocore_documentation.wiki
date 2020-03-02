@@ -1,7 +1,7 @@
 ## Code Tab
 This section is the meat-and-potatoes of our repo(s), and holds all physical code related to said repo.  This covers any functional programs, CWL wrapper scripts, configuration files, and pre-processing code. The following are to be included in any repository:
 * #### License
-We have not yet decided on the specific License to adhere to, probably GPL2, but one should exist nontheless.
+We have not yet decided on the specific License to adhere to, probably GPL3, but one should exist nonetheless.
 * #### Readme.txt
 While repository specific details should exist in the Wiki, there should also be a ReadMe file that contains instructions on how to use the code, any dependencies that may be required, and a short blurb as to what it is.
 * #### Docker File
