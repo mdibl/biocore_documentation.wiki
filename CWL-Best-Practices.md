@@ -6,5 +6,5 @@ CWL stands for the Common Workflow Language, and is our primary method of constr
 
 The intent of this document is to lay out the guidelines that the Biocore should adhere to when writing CWL code. There is a massive amount of potential design drift that can occur with these scripts, and this described framework will hopefully minimize or eliminate the chance of it happening. Since re-inventing the wheel is a waste of everyones time, below are links to the current documentation by CommonWL, and a few of their close collaborators.
 
-http://www.commonwl.org/user_guide/rec-practices/
-https://doc.arvados.org/user/cwl/cwl-style.html
+* http://www.commonwl.org/user_guide/rec-practices/
+* https://doc.arvados.org/user/cwl/cwl-style.html
