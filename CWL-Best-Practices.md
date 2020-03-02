@@ -9,3 +9,8 @@ The intent of this document is to lay out the guidelines that the Biocore should
 * http://www.commonwl.org/user_guide/rec-practices/
 * https://doc.arvados.org/user/cwl/cwl-style.html
 * https://docs.sevenbridges.com/docs/create-a-tool
+
+## Biocore Specifics
+
+### Capturing Output Streams
+While most documentation marks this as optional, we have decided that it is a required parameter, and must be included in code. For accurate reporting in the programs we use, stderr and stdout are required to be captured.
