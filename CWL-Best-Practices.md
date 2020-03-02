@@ -8,3 +8,4 @@ The intent of this document is to lay out the guidelines that the Biocore should
 
 * http://www.commonwl.org/user_guide/rec-practices/
 * https://doc.arvados.org/user/cwl/cwl-style.html
+* https://docs.sevenbridges.com/docs/create-a-tool
