@@ -15,6 +15,11 @@ The intent of this document is to lay out the guidelines that the Biocore should
 ### Capturing Output Streams
 While most documentation marks this as optional, we have decided that it is a required parameter, and must be included in our code. For accurate reporting in the programs we use, stderr and stdout need to be captured.
 
+* an example of a stdout statemet:
+```cwl
+stdout: $(inputs.reads.nameroot)_console_log.txt
+```
+
 ### Prefixing Output
 Not currently implemented, but ideally each tool would have a prefix associated with it's output, to improve upon identification and classification.
 
