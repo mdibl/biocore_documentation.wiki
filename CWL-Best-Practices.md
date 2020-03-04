@@ -29,7 +29,7 @@ outputs:
   * An id: helps keep code structured and reduce clutter
   * A default value, if applicable. While care should be taken to avoid hard-coding parameters, it is useful to have commonly used options included, allowing the script to run with a minimal YAML/JSON file
   * position, under inputBinding. Not absolutely necessary.
-  * A label or doc that briefly describes the component in question.
+  * A label or doc that briefly describes the component in question, along with optional parameters.
 ```cwl
 inputs:
   - id: input-format
