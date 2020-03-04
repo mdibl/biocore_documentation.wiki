@@ -11,7 +11,7 @@ The intent of this document is to lay out the guidelines that the Biocore should
 ### Capturing Output Streams
 * While most documentation marks this as optional, we have decided that it is a required parameter, and must be included in our code. For accurate reporting in the programs we use, stderr and stdout need to be captured.
 
-* the below code appends the name of the file passed in through input_obj, and writes stdout and stderr logs with the appropriate suffix's
+* The below code appends the name of the file passed in through input_obj, and writes stdout and stderr logs with the appropriate suffix's
 
 ```cwl
 stdout: $(inputs.input_obj.basename + "_norm-scanpy_console.txt")
@@ -26,8 +26,10 @@ outputs:
 ```
 ### Proper I/O Format
 * When writing the input and output Command Line parameters for a script it is important to include:
-  * an id: helps keep code structured and reduce clutter
-  * a default value, if applicable. While care should be taken to avoid hard-coding parameters, it is useful to have commonly used options included, allowing the script to run with a minimal YAML/JSON file
+  * An id: helps keep code structured and reduce clutter
+  * A default value, if applicable. While care should be taken to avoid hard-coding parameters, it is useful to have commonly used options included, allowing the script to run with a minimal YAML/JSON file
+  * position, under inputBinding. Not absolutely necessary.
+  * A label or doc that briefly describes the component in question. 
 ### Prefixing Output
 * Not currently implemented, but ideally each tool would have a prefix associated with it's output, to improve upon identification and classification.
 
