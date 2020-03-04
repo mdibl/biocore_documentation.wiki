@@ -41,7 +41,7 @@ inputs:
     label: 'Input object format [anndata|loom]'
 ```
 ### Schema Details
-* Description of Schema follo
+* Description of Schema followed
 * License used
 * The Copyright Holder(s)
 * Author(s)
