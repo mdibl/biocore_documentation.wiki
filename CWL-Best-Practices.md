@@ -40,7 +40,20 @@ inputs:
       prefix: '--input-format'
     label: 'Input object format [anndata|loom]'
 ```
-
+### Schema Details
+* Description of Schema follo
+* License used
+* The Copyright Holder(s)
+* Author(s)
+* Editor(s) (where applicable)
+```cwl
+$schemas:
+  - 'http://edamontology.org/EDAM_1.16.owl'
+  - 'https://schema.org/docs/schema_org_rdfa.html'
+s:license: "https://www.gnu.org/licenses/gpl-3.0.en.html"
+s:copyrightHolder: "MDIBL - MDI Biological Laboratory, 2020"
+s:author: "Nathaniel Maki"
+```
 ### Prefixing Output
 * Not currently implemented, but ideally each tool would have a prefix associated with it's output, to improve upon identification and classification.
 
