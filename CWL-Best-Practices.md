@@ -20,6 +20,7 @@ Not currently implemented, but ideally each tool would have a prefix associated 
 
 ### CWL Example Code
 * Below is some sample code demonstrating our standards in practice:
+```cwl
 cwlVersion: v1.0
 class: CommandLineTool
 
