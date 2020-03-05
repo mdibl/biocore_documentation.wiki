@@ -28,6 +28,7 @@ outputs:
 * In adhering to the Biocore's focus on building reproducible and portable bioinformatics tools, every CommandLineTool should contain reference to a docker container.
 * Currently exploring reliable resource(s) for existing tools (biocontainers, dockerhub, etc)
 * Will include a guide to Docker container creation and publication
+* Elixir certified?
 ```cwl
 hints:
   - class: DockerRequirement
