@@ -24,6 +24,15 @@ outputs:
   - id: error_log:
     type: stderr
 ```
+### Docker Integration
+* In adhering to the Biocore's focus on building reproducible and portable bioinformatics tools, every CommandLineTool should contain reference to a docker container.
+* Currently exploring reliable resource(s) for existing tools (biocontainers, dockerhub, etc)
+* Will include a guide to Docker container creation and publication
+```cwl
+hints:
+  - class: DockerRequirement
+    dockerPull: 'docker pull quay.io/biocontainers/scanpy-scripts:0.2.9--py_0'
+```
 ### Proper I/O Format
 * When writing the input and output Command Line parameters for a script it is important to include:
   * An id: helps keep code structured and reduce clutter
