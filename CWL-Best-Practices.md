@@ -95,7 +95,8 @@ cwlVersion: v1.0
 doc: >
     "Scanpy is a scalable toolkit for analyzing single-cell gene expression data built jointly with anndata. 
     It includes preprocessing, visualization, clustering, trajectory inference and differential expression testing. 
-    The Python-based implementation efficiently deals with datasets of more than one million cells."
+    The Python-based implementation efficiently deals with datasets of more than one million cells.
+    Link to current documentation: https://scanpy.readthedocs.io/en/stable/"
 
 label: 'Scanpy norm normalises data per cell'
 
@@ -104,6 +105,7 @@ hints:
     dockerPull: 'docker pull quay.io/biocontainers/scanpy-scripts:0.2.9--py_0'
 
 baseCommand: [scanpy-cli, norm]
+
 stdout: $(inputs.input_obj.basename + "_norm-scanpy_console.txt")
 stderr: $(inputs.input_obj.basename + "_norm-scanpy_error.txt")
 
