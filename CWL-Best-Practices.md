@@ -27,7 +27,7 @@ outputs:
 ### Integrated Documentation format
 * Each tool should come accompanied with a short Doc, describing its purpose and usage.
 * This can be acquired from the tools website, or internal documentation.
-* Additionally, there should be a concise, one-line label that **briefly** describes the tool.
+* Additionally, there should be a concise, label that **briefly** describes the tool.
 * While not every parameter in the CWL document needs a doc, each should have a label, outlining its purpose.
 * The goal of the above being to assist in portability and ease of use for users.
 * We should provide links to full documentation, but anyone should be able to use and understand our CWL code on its own.
@@ -176,7 +176,7 @@ inputs:
       position: 8
       prefix: '--fraction'
     label: 'Only use genes that make up less than this fraction of the total
-            count in ever cell, only these enes will sum up to the number
+            count in ever cell, only these genes will sum up to the number
             specified by --normalize-to'
 
   - id: input_obj
