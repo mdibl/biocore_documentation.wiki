@@ -4,7 +4,7 @@ CWL stands for the Common Workflow Language, and is our primary method of constr
 
 ## Rationale
 
-The intent of this document is to lay out the guidelines that the Biocore should adhere to when writing CWL code. There is a massive amount of potential design drift that can occur with these scripts, and this described framework will hopefully minimize or eliminate the chance of it happening. 
+The intent of this document is to lay out the guidelines that the Biocore should adhere to when writing CWL code. There is a massive amount of potential design drift that can occur within these scripts, and this described framework will hopefully minimize or eliminate the chance of it happening. 
 
 ## Biocore Specifics
 
