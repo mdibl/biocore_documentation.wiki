@@ -24,8 +24,25 @@ outputs:
   - id: error_log:
     type: stderr
 ```
+### Integrated Documentation format
+* Each tool should come accompanied with a short Doc, describing its purpose and usage.
+* This can be acquired from the tools website, or internal documentation.
+* Additionally, there should be a concise, one-line label that **briefly** describes the tool.
+* While not every parameter in the CWL document needs a doc, each should have a label, outlining its purpose.
+* The goal of the above being to assist in portability and ease of use for users.
+* We should provide links to full documentation, but anyone should be able to use and understand our CWL code on its own.
+* Below you can see the variation between an Doc and label
+```cwl
+doc: >
+    "Scanpy is a scalable toolkit for analyzing single-cell gene expression data built jointly with anndata. 
+    It includes preprocessing, visualization, clustering, trajectory inference and differential expression testing. 
+    The Python-based implementation efficiently deals with datasets of more than one million cells."
+```
+```cwl
+label: 'Scanpy norm normalises data per cell'
+```
 ### Docker Integration
-* In adhering to the Biocore's focus on building reproducible and portable bioinformatics tools, every CommandLineTool should contain reference to a docker container.
+* In adhering to the Biocore's focus on building reproducible and portable bioinformatics tools, every CommandLineTool should contain reference to a docker container
 * Currently exploring reliable resource(s) for existing tools (biocontainers, dockerhub, etc)
 * Will include a guide to Docker container creation and publication
 * Elixir certified?
