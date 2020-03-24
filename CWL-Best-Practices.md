@@ -27,7 +27,7 @@ outputs:
 ### Integrated Documentation format
 * Each tool should come accompanied with a short Doc, describing its purpose and usage.
 * This can be acquired from the tools website, or internal documentation.
-* Additionally, there should be a concise, label that **briefly** describes the tool.
+* Additionally, there should be a concise label that **briefly** describes the tool.
 * While not every parameter in the CWL document needs a doc, each should have a label, outlining its purpose.
 * The goal of the above being to assist in portability and ease of use for users.
 * Links to full documentation should be included, but anyone should be able to use and understand the CWL code on its own.
