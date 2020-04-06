@@ -1,10 +1,10 @@
 ## Introduction
 
-CWL stands for the Common Workflow Language, and is our primary method of constructing and executing both individual tools and entire pipelines for bioinformatics analysis.  CWL is a robust, portable, and flexible framework that is constantly being updated and improved by a very active development team, and its founders CommonWL.  Organizations such as EMBL-EBI, Melbourne Bioinformatics, and Arvados have incorporated this workflow language into their analytical pipelines.  CWL has been specifically designed to meet the requirements of highly data-intensive science, including Bioinformatics, Astronomy, and Machine Learning.
+CWL stands for the Common Workflow Language, and is our primary method of constructing and executing both individual tools and entire pipelines for bioinformatics analysis.  CWL is a robust, portable, and flexible framework that is constantly being updated and improved by a very active development team, and its founders, CommonWL.  Organizations such as EMBL-EBI, Melbourne Bioinformatics, and Arvados have incorporated this workflow language into their analytical pipelines.  CWL has been specifically designed to meet the requirements of highly data-intensive sciences, including Bioinformatics, Astronomy, and Machine Learning.
 
 ## Rationale
 
-The intent of this document is to lay out the guidelines that the Biocore should adhere to when writing CWL code. There is a massive amount of potential design drift that can occur within these scripts, and this described framework will hopefully minimize or eliminate the chance of it happening. 
+The intent of this document is to lay out the guidelines that the Biocore should adhere to when writing CWL code. There is a massive amount of potential design drift that can occur within these scripts, and this described framework will hopefully minimize or eliminate the chance of it happening.
 
 ## Biocore Specifics
 
