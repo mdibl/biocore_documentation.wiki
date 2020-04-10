@@ -10,6 +10,7 @@ Depending on the timetable we have (and the depth in which these courses will ex
 
 ## Links
 *  Melbourne Bioinformatics Course
+* * k
 	* https://www.melbournebioinformatics.org.au/tutorials/guides/bioinfo/
 * EMBL-EBI Bioinformatics for the Terrified
 	* https://www.ebi.ac.uk/training/online/course/bioinformatics-terrified/what-bioinformatics-0
