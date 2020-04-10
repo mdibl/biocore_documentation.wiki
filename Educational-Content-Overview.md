@@ -8,13 +8,16 @@ In how to structure these courses, I think setting up a Github repository contai
 
 Depending on the timetable we have (and the depth in which these courses will explore) I think we should also touch on using git version control, and maybe containerization and the importance of data parity. This would help cement the Bioinformatics Core’s goal of generating and maintaining robust and reproducible workflows and analyses. While some of the extra content may be a bit overkill, I believe that we should at least introduce them to the concepts, and especially the importance of following (our) best practices.
 
+An alternative to simply having a Github repo could be a MDIBL Bioinformatics Core Github site. Though fairly simple in structure, it may be worth it to have as a reference location. They're easy to make (the utility is built into Github), and can provide a bit more structure into where to go and what to do next, as opposed to just having a README as a guide.
+
 ## Links
 *  Melbourne Bioinformatics Course
-* * k
 	* https://www.melbournebioinformatics.org.au/tutorials/guides/bioinfo/
-* EMBL-EBI Bioinformatics for the Terrified
+* EMBL-EBI
 	* https://www.ebi.ac.uk/training/online/course/bioinformatics-terrified/what-bioinformatics-0
+        * https://www.ebi.ac.uk/training/online/course/guide-uniprot-students
 * HBC Training Material
+        * https://hbctraining.github.io/Intro-to-Shell/
 	* https://github.com/hbctraining/bioinformatics_online
 	* https://github.com/nathanielmki/bioinformatics_online/blob/master/lists/online_trainings.md
 * AWS S3 Tutorial
