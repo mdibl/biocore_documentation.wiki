@@ -227,8 +227,10 @@ In developing and updating CWL scripts, we have an internal pipeline in which th
 * Error + Console log reporting
 * Refinement of features if needed
 * Ensure docker integration + software versioning restrictions + metadata inclusion
+* Code *MUST* be tested on all platforms, both local hardware (bc-node0* or local workstation) and Amazon Cloud instance.
 
 #### Prod
 * The tool/workflow is feature complete and ready to be integrated into a pipeline (or ran standalone)
 * At this point, no modification should be put in place
 * Prod is restricted to *fully functioning* code
+* Available to run on any platform: Local machine, HPC cluster, Cloud Cluster
