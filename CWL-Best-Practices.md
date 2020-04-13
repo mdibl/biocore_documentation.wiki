@@ -211,3 +211,24 @@ Since re-inventing the wheel is a waste of everyones time, below are links to th
 * http://www.commonwl.org/user_guide/rec-practices/
 * https://doc.arvados.org/user/cwl/cwl-style.html
 * https://docs.sevenbridges.com/docs/create-a-tool
+
+### Notes on "Completeness"
+In developing and updating CWL scripts, we have an internal pipeline in which they transition through, based upon "Feature Completeness". By this I mean the measure by which a tool or workflow has reached all our standards, and is considered "done". We have three checkpoints, described below:
+
+#### Dev
+* Where all scripts begin, whether writing from scratch or updating an existing implementation
+* For general development, adding + streamlining of features
+* Layout + UI consistency (follows our design language)
+* Accompanying YAML files should also be written at this stage
+
+#### Staging
+* Testing platform
+* All required inputs/outputs/arguments, etc have been implemented properly
+* Error + Console log reporting
+* Refinement of features if needed
+* Ensure docker integration + software versioning restrictions + metadata inclusion
+
+#### Prod
+* The tool/workflow is feature complete and ready to be integrated into a pipeline (or ran standalone)
+* At this point, no modification should be put in place
+* Prod is restricted to *fully functioning* code
