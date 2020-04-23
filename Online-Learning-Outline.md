@@ -9,8 +9,8 @@
   * New and emerging technologies
 
 ### 2. Computational approaches to addressing the biological questions
-*	Fundamentals of genomic analysis (primarily that means HTS data analysis)
-*	Practical aspects of implementing genomic analysis in an efficient and reproducible manner
+* Fundamentals of genomic analysis (primarily that means HTS data analysis)
+* Practical aspects of implementing genomic analysis in an efficient and reproducible manner
 
 #### Expanding up these topics:
 
@@ -18,7 +18,7 @@
   * Background (literature and previous work)
   * This is largely going to be the major initial work, lead by the “non-computational” faculty mentor
   * While it would be the bulk of the work for a week or two, it can be interleaved with computational skills 
-  * Fundamental areas to cover:
+  * ****Fundamental areas to cover:
     * What is the fundamental question/problem being addressed?
     * What is the system in which the studies are performed?  Why this system?
     * What kind of data are we collecting and what questions can it answer?  What questions can it NOT answer?
