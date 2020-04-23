@@ -1,6 +1,6 @@
 ### Two general classes of knowledge that need to be conveyed to students/researchers getting started in remote computational biology.
 
-#### 1. The biology of the system of interest
+### 1. The biology of the system of interest
 * Background (literature and previous work in the lab),
   * What is known
   * Open questions
@@ -8,13 +8,13 @@
   * Current approaches
   * New and emerging technologies
 
-#### 2. Computational approaches to addressing the biological questions
+### 2. Computational approaches to addressing the biological questions
 *	Fundamentals of genomic analysis (primarily that means HTS data analysis)
 *	Practical aspects of implementing genomic analysis in an efficient and reproducible manner
 
 #### Expanding up these topics:
 
-1. The biology of the system of interest
+### 1. The biology of the system of interest
   * Background (literature and previous work)
   * This is largely going to be the major initial work, lead by the “non-computational” faculty mentor
   * While it would be the bulk of the work for a week or two, it can be interleaved with computational skills 
@@ -25,7 +25,7 @@
   * What are the auxiliary/additional tests that can address questions NOT ANSWERED by HTS data
   * Introduction to online biology resources/indexes (by Comp Bio people, if needed)
 
-* Types, techniques, and interpretations of genome-scale measurements
+#### * Types, techniques, and interpretations of genome-scale measurements
   * High Throughput Sequencing (HTS) techniques and data types
   * Library preparation, variations and implications (paired vs single-end, stranded, general or targeted)
   * Common applications of HTS 
@@ -39,7 +39,7 @@
   * External resources of existing publicly-accessible genomics measurements 
     * This is a key skill, since meta analysis is likely to be a big goal
 
-2. Computational approaches to addressing the biological questions
+### 2. Computational approaches to addressing the biological questions
 * Fundamentals of genomic analysis (primarily that means HTS data analysis)
   * Focus primarily on RNA-seq and perhaps scRNA-seq
     * Quality control: 
