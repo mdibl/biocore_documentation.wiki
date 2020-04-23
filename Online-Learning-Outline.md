@@ -25,7 +25,7 @@
   * What are the auxiliary/additional tests that can address questions NOT ANSWERED by HTS data
   * Introduction to online biology resources/indexes (by Comp Bio people, if needed)
 
-#### * Types, techniques, and interpretations of genome-scale measurements
+#### Types, techniques, and interpretations of genome-scale measurements
   * High Throughput Sequencing (HTS) techniques and data types
   * Library preparation, variations and implications (paired vs single-end, stranded, general or targeted)
   * Common applications of HTS 
@@ -58,22 +58,22 @@
       * Ontology
       * Homology/Orthology
 
-b.	Practical aspects of implementing genomic analysis in an efficient and reproducible manner
-•	Establishing proficiency in unix
-o	Command line operations (vs. point-and-click)
-o	Understanding (enough of) the file/program/system organization
-o	Batch scripting vs. running on demand
-•	Rigorous and Robust approaches to analysis
-o	Understanding workflow organization and execution 
-o	Reusable workflows with Common Workflow Language (CWL), docker containers, and JSON/YAML
-o	Version control with git/github
-•	Proficiency in cloud computing
-o	Remote logins and security
-o	Efficient storage/transfer of
-	Input data
-	Necessary auxiliary data (genomes, annotations, etc)
-	Output data (final and possibly intermediary)
-o	Best practices
-	Scripting, containers, version control
-	Minimize transfers where possible
-	Back-ups
+#### Practical aspects of implementing genomic analysis in an efficient and reproducible manner
+  * Establishing proficiency in unix
+    * Command line operations (vs. point-and-click)
+    * Understanding (enough of) the file/program/system organization
+    * Batch scripting vs. running on demand
+  * Rigorous and Robust approaches to analysis
+    * Understanding workflow organization and execution 
+    * Reusable workflows with Common Workflow Language (CWL), docker containers, and JSON/YAML
+    * Version control with git/github
+  * Proficiency in cloud computing
+    * Remote logins and security
+    * Efficient storage/transfer of
+      * Input data
+      * Necessary auxiliary data (genomes, annotations, etc)
+      * Output data (final and possibly intermediary)
+    * Best practices
+      * Scripting, containers, version control
+      * Minimize transfers where possible
+      * Back-ups
