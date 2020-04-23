@@ -24,6 +24,6 @@ An alternative to simply having a Github repo could be a MDIBL Bioinformatics Co
 	* https://aws.amazon.com/getting-started/hands-on/backup-files-to-amazon-s3/
 	* https://aws.amazon.com/getting-started/hands-on/launch-a-virtual-machine/
 * Galaxy RNA-seq Material
-* https://galaxyproject.org/tutorials/rb_rnaseq/
-* https://galaxyproject.github.io/training-material/topics/sequence-analysis/tutorials/quality control/tutorial.html
+  * https://galaxyproject.org/tutorials/rb_rnaseq/
+  * https://galaxyproject.github.io/training-material/topics/sequence-analysis/tutorials/quality control/tutorial.html
 
