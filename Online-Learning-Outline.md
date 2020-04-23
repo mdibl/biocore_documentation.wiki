@@ -2,11 +2,11 @@
 
 #### 1. The biology of the system of interest
 * 	Background (literature and previous work in the lab),
-* * 	What is known
-* * 	Open questions
+ *	What is known
+ * 	Open questions
 * 	Types, techniques, and interpretations of genome-scale measurements
-**	Current approaches
-**	New and emerging technologies
+ *	Current approaches
+ *	New and emerging technologies
 
 #### 2. Computational approaches to addressing the biological questions
 a.	Fundamentals of genomic analysis (primarily that means HTS data analysis)
