@@ -1,12 +1,12 @@
 ### Two general classes of knowledge that need to be conveyed to students/researchers getting started in remote computational biology.
 
 #### 1. The biology of the system of interest
-a.	Background (literature and previous work in the lab),
-i.	What is known
-ii.	Open questions
-b.	Types, techniques, and interpretations of genome-scale measurements
-i.	Current approaches
-ii.	New and emerging technologies
+* 	Background (literature and previous work in the lab),
+* * 	What is known
+* * 	Open questions
+* 	Types, techniques, and interpretations of genome-scale measurements
+**	Current approaches
+**	New and emerging technologies
 
 #### 2. Computational approaches to addressing the biological questions
 a.	Fundamentals of genomic analysis (primarily that means HTS data analysis)
