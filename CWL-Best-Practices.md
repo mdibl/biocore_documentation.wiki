@@ -103,6 +103,7 @@ $schemas:
 Since re-inventing the wheel is a waste of everyones time, below are links to the current documentation by CommonWL, and a few of their close collaborators.
 
 * http://www.commonwl.org/user_guide/rec-practices/
+* https://www.commonwl.org/v1.1/CommandLineTool.html
 * https://doc.arvados.org/user/cwl/cwl-style.html
 * https://docs.sevenbridges.com/docs/create-a-tool
 
