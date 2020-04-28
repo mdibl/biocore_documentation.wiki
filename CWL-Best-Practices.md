@@ -31,7 +31,7 @@ stderr: $(inputs.seqfile[0].basename + "_fastqc_error.txt")
 * While not every parameter in the CWL document needs a doc, each should have a label, outlining its purpose.
 * The goal of the above being to assist in portability and ease of use for users.
 * Links to full documentation should be included, but anyone should be able to use and understand the CWL code on its own.
-* Below you can see the variation between an Doc and label
+* Variation between a doc and label
 ```cwl
 doc: >
      "FastQC aims to provide a simple way to do some quality control checks on raw sequence data coming from high throughput sequencing pipelines. 
