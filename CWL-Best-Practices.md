@@ -68,25 +68,12 @@ inputs:
       position: 100
 ```
 ### Schema Details
-* Description of Schema followed
+* Copyright Holder(s)
 * License used
-* The Copyright Holder(s)
+* Code Repository Location
 * Author(s)
-* Editor(s) (where applicable)
-```cwl
-$schemas:
-  - 'http://edamontology.org/EDAM_1.16.owl'
-  - 'https://schema.org/docs/schema_org_rdfa.html'
-s:license: "https://www.gnu.org/licenses/gpl-3.0.en.html"
-s:copyrightHolder: "MDIBL - MDI Biological Laboratory, 2020"
-s:author: "Nathaniel Maki"
-```
-### Prefixing Output
-* Not currently implemented, but ideally each tool would have a prefix associated with it's output, to improve upon identification and classification.
+* Description of Schema followed
 
-### Schema, Licensing, and Author Credit
-* When writing and updating CWL code, included should be relevant license/copyright information and author contribution.
-* Large number of tools already written by other developers and organizations
 ```cwl
 $namespaces:
   s: https://schema.org/
@@ -109,6 +96,9 @@ $schemas:
   - https://schema.org/docs/schema_org_rdfa.html
   - http://edamontology.org/EDAM_1.18.owl
 ```
+### Prefixing Output
+* Not currently implemented, but ideally each tool would have a prefix associated with its output, to improve upon identification and classification.
+
 ### Example CWL script in its entirety:
 
 ```cwl
