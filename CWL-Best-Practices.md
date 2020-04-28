@@ -42,7 +42,8 @@ doc: >
 'FastQC: A quality control tool for high throughput sequence data'
 ```
 ### Docker Integration
-* In adhering to the Biocore's focus on building reproducible and portable bioinformatics tools, every CommandLineTool should contain reference to a docker container
+* In adhering to the Biocore's focus on building reproducible and portable bioinformatics tools, every CommandLineTool should contain reference to a docker container.
+* This lets a user execute our code on *any* platform, with the only hard requirement being Docker and CWLtool installed.
 * Currently exploring reliable resource(s) for existing tools (biocontainers, dockerhub, etc)
 * Will include a guide to Docker container creation and publication
 * Elixir certified?
