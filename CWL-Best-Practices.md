@@ -32,6 +32,7 @@ stderr: $(inputs.seqfile[0].basename + "_fastqc_error.txt")
 * The goal being to assist in portability and ease of use for users.
 * Links to full documentation should be included in the introductory doc.
 * Variation between a doc and label
+* doc:
 ```cwl
 doc: >
      "FastQC aims to provide a simple way to do some quality control checks on raw sequence data coming from high throughput sequencing pipelines. 
@@ -39,7 +40,8 @@ doc: >
      be aware before doing any further analysis. Documenation can be found here: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/"
 ```
 ```cwl
-'FastQC: A quality control tool for high throughput sequence data'
+* label:
+"FastQC: A quality control tool for high throughput sequence data"
 ```
 ### Docker Integration
 * In adhering to the Biocore's focus on building reproducible and portable bioinformatics tools, every CommandLineTool should contain reference to a docker container.
@@ -61,7 +63,7 @@ hints:
 ```cwl
 inputs:
   seqfile:
-    label: 'a set of sequence files'
+    label: "a set of sequence files"
     doc: "a set of sequence files"
     type: File[]
     inputBinding:
