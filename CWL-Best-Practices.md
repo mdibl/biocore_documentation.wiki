@@ -150,7 +150,7 @@ inputs:
       prefix: --nano
 
   nofilter:
-    label: 'If running with --casava then don't remove read flagged by casava as poor quality when performing the QC analysis.'
+    label: 'If running with --casava then don't remove read flagged by casava as poor quality when performing the QC analysis'
     doc: "If running with --casava then don't remove read flagged by casava as poor quality when performing the QC analysis."
     type: boolean?
     default: false
