@@ -32,15 +32,15 @@ stderr: $(inputs.seqfile[0].basename + "_fastqc_error.txt")
 * The goal being to assist in portability and ease of use for users.
 * Links to full documentation should be included in the introductory doc.
 * Variation between a doc and label
-* doc:
+#### doc:
 ```cwl
 doc: >
      "FastQC aims to provide a simple way to do some quality control checks on raw sequence data coming from high throughput sequencing pipelines. 
      It provides a modular set of analyses which you can use to give a quick impression of whether your data has any problems of which you should 
      be aware before doing any further analysis. Documenation can be found here: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/"
 ```
+#### label:
 ```cwl
-* label:
 "FastQC: A quality control tool for high throughput sequence data"
 ```
 ### Docker Integration
