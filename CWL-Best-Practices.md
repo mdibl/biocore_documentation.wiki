@@ -98,6 +98,8 @@ $schemas:
   - https://schema.org/docs/schema_org_rdfa.html
   - http://edamontology.org/EDAM_1.18.owl
 ```
+### Origin Citation
+* Underneath the schema details, if applicable, a link to the Github repository that the code was sourced from should be included.
 ### Prefixing Output
 * Not currently implemented, but ideally each tool would have a prefix associated with its output, to improve upon identification and classification.
 
