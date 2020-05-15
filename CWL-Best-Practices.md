@@ -24,7 +24,7 @@ outputs:
 stdout: $(inputs.seqfile[0].basename + "_fastqc_console.txt")
 stderr: $(inputs.seqfile[0].basename + "_fastqc_error.txt")
 ```
-### Integrated Documentation format
+### Documentation Integration
 * Each tool should come accompanied with a short Doc, describing its purpose and usage.
 * This can be acquired from the tools website, or internal documentation.
 * Additionally, there should be a concise label that **briefly** describes the tool.
@@ -54,6 +54,12 @@ hints:
   DockerRequirement:
     dockerPull: quay.io/biocontainers/fastqc:0.11.7--pl5.22.0_2
 ```
+### CWL script + YAML file Naming Conventions
+* When writing + adapting new and existing tools, the name of the wrapper should match exactly to the tool it is being developed for.
+* For example, when wrapping STAR index, the filename would look like STAR-index as opposed to star-index.
+* Additionally, hyphens should be used where they occur (i.e, in a baseCommand), and underscores for subtools.
+* In regards to YAML, currently the only distinction as of now, is to make sure that all test files are written as .yaml as opposed to .yml.
+
 ### Proper I/O Format
 * When writing the input and output Command Line parameters for a script it is important to include:
   * A descriptive title.
