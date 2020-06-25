@@ -129,7 +129,7 @@ Program = fastqc
 Type of output = console
 Type of file = txt
 ```
-* The prefix portion would begin at the Experiment level, and end at the Sample.
+* The prefix portion would begin at the Experiment level, and end at the Program.
 ### Links of Interest
 Since re-inventing the wheel is a waste of everyones time, below are links to the current documentation by CommonWL, and a few of their close collaborators.
 
