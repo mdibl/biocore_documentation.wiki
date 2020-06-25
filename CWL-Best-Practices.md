@@ -107,8 +107,29 @@ $schemas:
 ### Origin Citation
 * Underneath the schema details, if applicable, a link to the Github repository that the code was sourced from should be included.
 ### Prefixing Output
-* Not currently implemented, but ideally each tool would have a prefix associated with its output, to improve upon identification and classification.
-
+* In addition to output logging, a prefix should be added to each output of any CommandLineTool that you are working with.
+* This assists in improving our ability to locate and define these files, and avoids accidentally overwriting existing output when brining them together from various runs (i.e, generic output.SAM files)
+* To properly implement, include the following as an input in your base CommandLineTool CWL file:
+```cwl
+  output_prefix:
+    label: "prefix to be added to output files"
+    doc: "creates a tag to be added to output file names"
+    type: string?
+    default: ""
+    inputBinding: null
+```
+* Then, define the output_prefix input parameter in the accompanying YAML/JSON configuration file
+* An example of a format that could be used: ```jcoffman_003.1849385738.0GRKO_1_S17_LALL.fastqc.console.txt```
+* Breakdown:
+```
+Experiment = jcoffman_003
+Analysis = 1849385738
+Sample = 0GRKO_1_S17_LALL
+Program = fastqc
+Type of output = console
+Type of file = txt
+```
+* The prefix portion would begin at the Experiment level, and end at the Sample.
 ### Links of Interest
 Since re-inventing the wheel is a waste of everyones time, below are links to the current documentation by CommonWL, and a few of their close collaborators.
 
