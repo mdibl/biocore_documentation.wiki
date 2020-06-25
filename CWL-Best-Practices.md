@@ -6,7 +6,7 @@ CWL stands for the Common Workflow Language, and is our primary method of constr
 
 The intent of this document is to lay out the guidelines that the Biocore should adhere to when writing CWL code. There is a massive amount of potential design drift that can occur within these scripts, and this described framework will hopefully minimize or eliminate the chance of it happening.
 
-## Biocore Specifics
+## MDIBL Computational Core Specifics
 
 ### Capturing Output Streams
 * While most documentation marks this as optional, we have decided that it is a required parameter, and must be included in our code. For accurate reporting in the programs we use, stderr and stdout need to be captured.
