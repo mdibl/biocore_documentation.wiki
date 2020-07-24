@@ -139,6 +139,9 @@ Since re-inventing the wheel is a waste of everyones time, below are links to th
 * https://docs.sevenbridges.com/docs/create-a-tool
 
 ### Notes on "Completeness"
+
+### This method of completeness is deprecated. We will be using standard Git-flow when working on code.
+
 In developing and updating CWL scripts, we have an internal pipeline in which they transition through, based upon "Feature Completeness". By this I mean the measure by which a tool or workflow has reached all our standards, and is considered "done". We have three checkpoints, described below:
 
 #### Dev
