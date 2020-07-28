@@ -131,13 +131,6 @@ Type of output = console
 Type of file = txt
 ```
 * The prefix portion would begin at the Experiment level, and end at the Program.
-### Links of Interest
-Since re-inventing the wheel is a waste of everyones time, below are links to the current documentation by CommonWL, and a few of their close collaborators.
-
-* http://www.commonwl.org/user_guide/rec-practices/
-* https://www.commonwl.org/v1.1/CommandLineTool.html
-* https://doc.arvados.org/user/cwl/cwl-style.html
-* https://docs.sevenbridges.com/docs/create-a-tool
 
 ### Proper Development Flow
 * Use standard git-flow, tested and feature-complete scripts should exist in the master branch.
@@ -321,3 +314,10 @@ $schemas:
   - https://schema.org/docs/schema_org_rdfa.html
   - http://edamontology.org/EDAM_1.18.owl
 ```
+### Links of Interest
+Since re-inventing the wheel is a waste of everyones time, below are links to the current documentation by CommonWL, and a few of their close collaborators.
+
+* http://www.commonwl.org/user_guide/rec-practices/
+* https://www.commonwl.org/v1.1/CommandLineTool.html
+* https://doc.arvados.org/user/cwl/cwl-style.html
+* https://docs.sevenbridges.com/docs/create-a-tool
