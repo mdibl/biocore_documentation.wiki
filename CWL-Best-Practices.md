@@ -8,22 +8,6 @@ The intent of this document is to lay out the guidelines that the MDIBL Computat
 
 ## MDIBL Computational Core Specifics
 
-### Capturing Output Streams
-* While most documentation marks this as optional, we have decided that it is a required parameter, and must be included in our code. For accurate reporting in the programs we use, stderr and stdout need to be captured.
-
-* The below code appends the name of the file passed in through input_obj, and writes stdout and stderr logs with the appropriate suffix's
-
-```cwl
-outputs:
-  console_log:
-    type: stdout
-
-  error_log:
-    type: stderr
-
-stdout: $(inputs.seqfile[0].basename + "_fastqc_console.txt")
-stderr: $(inputs.seqfile[0].basename + "_fastqc_error.txt")
-```
 ### Documentation Integration
 * Each tool should come accompanied with a short Doc, describing its purpose and usage.
 * This can be acquired from the tools website, or internal documentation.
@@ -63,8 +47,8 @@ hints:
 ### Proper I/O Format
 * When writing the input and output Command Line parameters for a script it is important to include:
   * A descriptive title.
-  * A default value, if applicable. While care should be taken to avoid hard-coding parameters, it is useful to have commonly used options included, allowing the script to run with a minimal YAML/JSON file
-  * position, under inputBinding. Not absolutely necessary.
+  * Default values: while it is convenient to include these, in moving towards having more reproducible scripts, we are discouraging the use of this parameter. When possible, values should be passed in through the companion YAML/JSON file. 
+  * position (not always necessary, but lends structure to the inputs of your script)
   * A label and/or doc that briefly describes the component in question, along with optional parameters.
 ```cwl
 inputs:
@@ -106,6 +90,23 @@ $schemas:
 ```
 ### Origin Citation
 * Underneath the schema details, if applicable, a link to the Github repository that the code was sourced from should be included.
+
+### Capturing Output Streams
+* While most documentation marks this as optional, we have decided that it is a required parameter, and must be included in our code. For accurate reporting in the programs we use, stderr and stdout need to be captured.
+
+* The below code captures and outputs both STDERR and STDOUT for the given tool.
+
+```cwl
+outputs:
+  console_log:
+    type: stdout
+
+  error_log:
+    type: stderr
+
+stdout: fastqc_console.txt
+stderr: fastqc_error.txt
+```
 ### Prefixing Output
 * In addition to output logging, a prefix should be added to each output of any CommandLineTool that you are working with.
 * This assists in improving our ability to locate and define these files, and avoids accidentally overwriting existing output when brining them together from various runs (i.e, generic output.SAM files)
@@ -138,30 +139,15 @@ Since re-inventing the wheel is a waste of everyones time, below are links to th
 * https://doc.arvados.org/user/cwl/cwl-style.html
 * https://docs.sevenbridges.com/docs/create-a-tool
 
-### Notes on "Completeness"
-
-### This method of completeness is deprecated. We will be using standard Git-flow when working on code.
-
-In developing and updating CWL scripts, we have an internal pipeline in which they transition through, based upon "Feature Completeness". By this I mean the measure by which a tool or workflow has reached all our standards, and is considered "done". We have three checkpoints, described below:
-
-#### Dev
-* Where all scripts begin, whether writing from scratch or updating an existing implementation
-* For general development, adding + streamlining of features
-* Layout + UI consistency (follows our design language)
-* Accompanying YAML files should also be written at this stage
-
-#### Staging
-* Testing platform
-* All required inputs/outputs/arguments, etc have been implemented properly
-* Error + Console log reporting
-* Refinement of features if needed
-* Ensure docker integration + software versioning restrictions + metadata inclusion
-* Code *MUST* be able to run on all platforms, both local hardware (bc-node0* or local workstation) and Amazon Cloud instance.
-
-#### Prod
-* The tool/workflow is feature complete and ready to be integrated into a pipeline (or ran standalone)
-* At this point, no modification should be put in place
-* Prod is restricted to *fully functioning* code
+### Proper Development Flow
+* Use standard git-flow, tested and feature-complete scripts should exist in the master branch.
+* Any new or existing scripts that are being written/updated should stay in a development branch until:
+  * It runs as expected, with all current features, and provides expected output.
+  * It has been thoroughly tested to work with its external or in-house docker container.
+* Once the above conditions have been met, the tool should then be merged into master.
+* Any new feature to be added to a tool/workflow should be done by the creation of a feature branch, where that addition will be developed.
+  * Once its has been tested, move it to development and test in any relevant workflows/contexts.
+  * If it passes all of the conditions for dev, then update the tool by merging into master
 
 ### Example CWL script in its entirety:
 
@@ -311,8 +297,8 @@ outputs:
   error_log:
     type: stderr
 
-stdout: $(inputs.seqfile[0].basename + "_fastqc_console.txt")
-stderr: $(inputs.seqfile[0].basename + "_fastqc_error.txt")
+stdout: fastqc_console.txt
+stderr: fastqc_error.txt
 
 $namespaces:
   s: https://schema.org/
